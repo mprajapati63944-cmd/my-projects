@@ -1,0 +1,501 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Sans-serif;
+}
+
+body {
+    width: 100vw;
+}
+
+a {
+    text-decoration: none;
+    font-size: 12px;
+    height: 18px;
+    padding: 5px;
+}
+
+.head1 {
+    display: flex;
+    justify-content: end;
+    justify-items: center;
+    width: 100vw;
+    background-color: #E8E8E8;
+}
+
+.head1 a {
+    background-color: rgba(245, 129, 21, 0.925);
+    margin-left: 15px;
+    color: white;
+}
+
+.head-2 {
+    display: flex;
+    height: 62px;
+    width: 100vw;
+    padding: 15px;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 10px;
+}
+
+.head-2 select {
+    border: none;
+    font-size: 13px;
+    padding-right: 3px;
+    font-weight: bold;
+}
+
+.home-icon {
+    font-size: 22px;
+    margin: 0px;
+    color: white;
+    background-color: rgba(245, 129, 21, 0.925);
+    padding: 8px;
+}
+
+.search-icon {
+    font-size: 18px;
+    margin: 0px;
+    color: white;
+    background-color: rgba(245, 129, 21, 0.925);
+    padding: 8px;
+    border-radius: 50%;
+}
+
+marquee {
+    display: flex;
+    background-color: rgba(93, 179, 230, 0.884);
+    padding: 3px;
+}
+
+.marquee {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 100px;
+}
+
+.marquee a {
+    font-size: 14px;
+    color: rgb(56, 0, 185);
+    font-weight: 500;
+    display: flex;
+}
+
+.marquee img {
+    height: 28px;
+    width: 50px;
+    align-items: center;
+    margin-top: -5px;
+}
+
+.image {
+    width: 100vw;
+    height: 480px;
+    background-color: #E8E8E8;
+    margin-top: 10px;
+}
+
+.image img {
+    height: 480px;
+    width: 100vw;
+}
+
+.black {
+    width: 100vw;
+    height: 200px;
+    background-color: black;
+    opacity: 0.8;
+}
+
+.black img {
+    width: 100vw;
+    height: 200px;
+}
+
+.addmission {
+    background-color: #E8E8E8;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.addmission h1 {
+    background-color: rgb(12, 83, 66);
+    font-size: 35px;
+    color: white;
+    width: 80vw;
+    margin: 20px;
+    text-align: center;
+    height: 40px;
+}
+
+.select-collect {
+    display: flex;
+    width: 80vw;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+}
+
+.select {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.select select {
+    border: none;
+    width: 520px;
+    height: 50px;
+    margin: 10px;
+    font-size: 16px;
+    padding: 8px;
+    color: white;
+    font-weight: bold;
+}
+
+.select-1 select {
+    background-color: rgba(240, 103, 50, 0.829);
+}
+
+.select-2 select {
+    background-color: rgba(65, 66, 66, 0.884);
+}
+
+.why {
+    background-color: #ffffff;
+    width: 90vw;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px;
+}
+
+.why h1 {
+    background-color: rgba(24, 101, 243, 0.932);
+    font-size: 35px;
+    color: white;
+    width: 80vw;
+    margin: 10px;
+    text-align: center;
+    height: 40px;
+}
+
+.para1 {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+}
+
+.para1 i {
+    font-size: 22px;
+    padding: 10px;
+    color: white;
+    border-radius: 50%;
+    background-color: rgb(48, 47, 47);
+    margin: 0px 15px 0px 15px;
+}
+
+.paragraph p {
+    margin: 20px 80px 20px 80px;
+    color: #b3b1b1;
+    font-weight: 100;
+    line-height: 1.6;
+}
+
+.study {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.video-banner {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 30px;
+    height: 350px;
+    width: 100vw;
+    background-color: rgba(240, 103, 50, 0.829);
+}
+
+.video-banner h2 {
+    font-size: 30px;
+}
+
+.notice-board {
+    width: 30vw;
+    height: 350px;
+    text-align: center;
+}
+
+.notice-board img {
+    height: 28px;
+    width: 50px;
+    align-items: center;
+    margin-bottom: -5px;
+}
+
+.notice-board a {
+    font-size: 13px;
+    color: white;
+}
+
+.notice-board marquee {
+    background-color: transparent;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.notice-board h2 {
+    padding-bottom: 15px;
+}
+
+.glimpse {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-right: -50px;
+}
+
+video {
+    margin-top: 30px;
+}
+
+.pict {
+    width: 70vw;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+    align-items: center;
+    background-color: white;
+    gap: 10px;
+}
+
+.pict2 {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 800px;
+    background-color: #f5f4f4ee;
+    padding: 15px;
+}
+
+.pict2 button {
+    background-color: rgb(240, 75, 63);
+    color: white;
+    border: none;
+    height: 40px;
+    width: 100px;
+    margin-top: 10px;
+}
+
+.par2 {
+    font-size: 14px;
+    padding: 8px;
+    line-height: 1.6;
+}
+
+.par1 {
+    font-size: 25px;
+    padding: 8px;
+}
+
+.news {
+    background-color: #f3f2f2;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.news h1 {
+    background-color: rgb(12, 83, 66);
+    font-size: 35px;
+    color: white;
+    width: 80vw;
+    text-align: center;
+    height: 40px;
+    margin: 20px;
+}
+
+.gallery {
+    width: 100vw;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(7, 5, 124, 0.932);
+    height: 1180px;
+}
+
+.gallery h1 {
+    color: rgb(103, 20, 236);
+    margin: 30px;
+    font-size: 35px;
+}
+
+.gallery-images {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery-images img {
+    margin-bottom: -15px;
+}
+
+.gallery p {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.say h1 {
+    background-color: rgb(39, 1, 109);
+    font-size: 35px;
+    color: white;
+    width: 80vw;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    text-align: center;
+    height: 40px;
+}
+
+.say {
+    display: flex;
+    justify-content: center;
+}
+
+.feedback {
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 5 px;
+    flex-wrap: wrap;
+    height: 450px;
+}
+
+.student {
+    height: 300px;
+    width: 600px;
+    background-color: white;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -40px;
+}
+
+.student p {
+    margin: 20px;
+    line-height: 1.7;
+    font-size: 15px;
+    padding: 20px;
+    color: #8d8b8b;
+    font-weight: 550;
+    text-align: center;
+}
+
+.circle1 {
+    background-color: rgb(226, 26, 26);
+    border-radius: 50%;
+    height: 120px;
+    width: 120px;
+    position: relative;
+    margin-top: -140px;
+    margin-left: 40px;
+    background-image: url("circle1.png");
+    background-size: contain;
+}
+
+.circle2 {
+    background-color: rgb(226, 26, 26);
+    border-radius: 50%;
+    height: 120px;
+    width: 120px;
+    position: relative;
+    margin-top: -130px;
+    margin-left: 700px;
+    background-image: url("circle2.png");
+    background-size: contain;
+}
+
+.footer {
+    background-color: black;
+    position: relative;
+    width: 100vw;
+    bottom: 0;
+    margin-top: 50px;
+    height: 900px;
+    color: white;
+}
+
+.foot {
+    display: flex;
+    padding-top: 30px;
+    gap: 30px;
+    flex-direction: column;
+    width: 30vw;
+}
+
+.foot ul {
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+}
+
+.foot ul li {
+    margin: 6px 0px 6px 0px;
+    font-size: 14px;
+    color: #b3b1b1;
+    align-items: center;
+    padding: 3px;
+}
+
+.content {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 280px;
+    margin: 60px;
+}
+
+.foot ul li i {
+    color: rgba(245, 129, 21, 0.925);
+    padding-right: 8px;
+    margin-left: -8px;
+}
+
+.copyright {
+    height: 60px;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(35, 78, 216);
+}
+
+.copyright p {
+    color: #9e9d9d;
+    font-size: 15px;
+    margin-lef: 50px;
+}
+
+.icons {
+    width: 65vw;
+    display: flex;
+    gap: 8px;
+    justify-content: end;
+    font-size: 25px;
+    padding: 5px;
+}
