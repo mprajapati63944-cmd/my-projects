@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    
+    body {
+        background-color: rgb(211, 204, 204);
+        height: 100vh;
+        width: 100vw;
+    }
+    
+    .flexbox {
+        display: flex;
+        justify-content: end;
+        height: 70px;
+        width: 100vw;
+        background-color: rgb(37, 36, 36);
+        color: white;
+        align-items: center;
+    }
+    
+    .flexbox img {
+        margin-right: 10px;
+        height: 80px;
+        width: 80px;
+    }
+    
+    .flexbox p {
+        font-size: 22px;
+        margin-right: 400px;
+    }
+    
+    ul {
+        display: flex;
+        justify-content: end;
+        list-style-type: none;
+        margin: 0px;
+        padding: 0px;
+        margin-right: 100px;
+        align-items: center;
+    }
+    
+    li {
+        background-color: transparent;
+        border-radius: 20%;
+        font-size: 15px;
+        padding: 10px;
+        margin: 20px;
+        transition: ease-in-out 0.3s;
+    }
+    
+    li:hover {
+        background-color: rgb(74, 181, 223);
+        font-size: 18px;
+    }
+    
+    .intro {
+        height: 300px;
+        width: 500px;
+        margin: 100px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        margin-left: -50px;
+    }
+    
+    .intro span {
+        color: rgb(82, 80, 80);
+        font-size: 22px;
+    }
+    
+    .intro p {
+        font-size: 18px;
+    }
+    
+    .boxes {
+        display: flex;
+        font-size: 18px;
+    }
+    
+    .box1 {
+        border: 2px solid rgb(74, 181, 223);
+        background-color: transparent;
+        padding: 10px;
+        border-radius: 12px;
+        font-weight: bold;
+        color: rgb(74, 181, 223);
+        margin-right: 20px;
+        transition: ease-in-out 0.3s;
+    }
+    
+    .box1:hover {
+        background-color: rgb(74, 181, 223);
+        font-size: 20px;
+        border: 3px solid rgb(74, 181, 223);
+        color: white;
+    }
+    
+    .user-logo {
+        height: 300px;
+        width: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 150px;
+        background-color: rgb(74, 181, 223);
+        border-radius: 50%;
+    }
+    
+    .intro-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .about-section {
+        height: 500px;
+        width: 100vw;
+        background-color: white;
+        margin-top: -40px;
+    }
+    
+    .about {
+        height: 100px;
+        width: 100vw;
+        margin-bottom: 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 20px;
+        padding: 30px;
+    }
+    
+    .about-content {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        margin-top: -20px;
+    }
+    
+    .lorem {
+        height: 300px;
+        width: 400px;
+        margin-left: 150px;
+        font-size: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+    
+    u {
+        list-style: underline;
+        underline-color: rgb(74, 181, 223);
+    }
+    
+    .skill-section {
+        height: 300px;
+        width: 100vw;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        margin-top: -50px;
+        margin-bottom: 80px;
+    }
+    
+    .box {
+        height: 200px;
+        margin: 10px;
+        display: flex;
+        justify-content: space-evenly;
+        flex-direction: column;
+        padding: 0px;
+        margin: 0px;
+    }
+    
+    .poll {
+        height: 7px;
+        width: 300px;
+        background-color: rgb(185, 181, 181);
+        border-radius: 17px;
+    }
+    
+    .box h3 {
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 22px;
+    }
+    
+    .box p {
+        font-size: 15px;
+    }
+    
+    .poll-color {
+        height: 7px;
+        width: 280px;
+        background-color: rgb(19, 150, 202);
+        border-top-left-radius: 17px;
+        border-bottom-left-radius: 17px;
+    }
+    
+    .project-section {
+        height: 500px;
+        width: 100vw;
+        background-color: white;
+        margin-top: -40px;
+    }
+    
+    .frame1 {
+        height: 250px;
+        width: 250px;
+        background-color: rgb(238, 235, 235);
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        color: black;
+    }
+    
+    .frames {
+        height: 250px;
+        width: 100vw;
+        display: flex;
+        justify-content: space-evenly;
+    }
+    
+    .frame-icon {
+        height: 160px;
+        width: 250px;
+        color: white;
+        background-color: rgb(74, 181, 223);
+        font-size: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+    }
+    
+    .all-contact {
+        background-color: rgb(211, 204, 204);
+        display: flex;
+        flex-direction: row;
+        height: 500px;
+        width: 100vw;
+        height: 500px;
+    }
+    
+    .info {
+        background-color: rgb(211, 204, 204);
+        width: 50vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        padding-left: 150px;
+    }
+    
+    .info {
+        font-size: 13px;
+    }
+    
+    .para1 {
+        font-size: 35px;
+        margin-top: -20px;
+        font-weight: bold;
+    }
+    
+    .para2 {
+        font-size: 17px;
+        color: rgb(82, 80, 80);
+    }
+    
+    form {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        background-color: white;
+        height: 430px;
+        width: 500px;
+        border-radius: 20px;
+        margin-left: -80px;
+    }
+    
+    form input {
+        margin-left: 20px;
+        margin-right: 20px;
+        border-radius: 5px;
+        height: 30px;
+        border: 1px solid rgb(211, 204, 204);
+        padding: 10px;
+    }
+    
+    form textarea {
+        margin-left: 20px;
+        margin-right: 20px;
+        border-radius: 5px;
+        height: 60px;
+        padding: 10px;
+        border: 1px solid rgb(211, 204, 204);
+    }
+    
+    form button {
+        margin-left: 20px;
+        margin-right: 20px;
+        height: 40px;
+        width: 35%;
+    }
+    
+    .info p i {
+        margin-right: 10px;
+        background-color: rgb(74, 181, 223);
+        color: white;
+        font-size: 15px;
+        border-radius: 50%;
+        padding: 10px;
+    }
+    
+    .social-icons {
+        display: flex;
+        gap: 20px;
+        font-size: 20px;
+        margin-top: 10px;
+    }
+    
+    .social-icons i {
+        background-color: rgb(92, 92, 92);
+        color: white;
+        padding: 10px;
+        border-radius: 50%;
+        transition: ease-in-out 0.3s;
+    }
+    
+    .submit {
+        background-color: rgb(74, 181, 223);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 17px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+</style>
+
+<body>
+    <div class="flexbox">
+
+        <img src="logo.png">
+        <p>Mohit Prajapati</p>
+
+        <ul>
+
+            <li>Home</li>
+            <li>About</li>
+            <li>Skills</li>
+            <li>Projcts</li>
+            <li>Contact</li>
+
+        </ul>
+    </div>
+
+    <div class="intro-section">
+        <div class="intro">
+            <h1>Hi , I'm Mohit Prajapati</h1>
+            <span>Frontend web Developer</span>
+            <p>I created a beautiful website with clean code and mordern design principle</p>
+            <div class="boxes">
+                <div class="box1">
+                    <p>View my work</p>
+                </div>
+
+                <div class="box1">
+                    Contact me </div>
+            </div>
+        </div>
+        <div class="user-logo">
+            <i class="fa-solid fa-user"></i>
+        </div>
+    </div>
+    <div class="about-section">
+        <div class="about">
+            <h2>Abo<u>ut </u>Me</h2>
+        </div>
+        <div class="about-content">
+            <div class="user-logo"><i class="fa-solid fa-code"></i></div>
+            <div class="lorem">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga voluptas possimus culpa rerum aut explicabo, quis cupiditate. Ab facere sint odio repudiandae quae harum adipisci officia commodi qui voluptatibus! Aut? Possimus dolores debitis
+                    nostrum fugiat aliquam voluptatum illum, nihil cum quia aperiam.
+                    <br>
+                    <br> Praesentium quos aperiam sint saepe autem ad deserunt recusandae voluptatibus libero harum! Accusantium qui nisi ad perferendis ipsa.</p>
+                <p><b>Email : </b> mprajapati63944@gmail.com</p>
+                <p><b>Location : </b> Rai University Ahmedabad ,Gujarat</p>
+                <p><b>Education : </b> B.tech CSE(AI/Ml)</p>
+            </div>
+        </div>
+    </div>
+    <div class="about">
+        <h2>My Skills</h2>
+    </div>
+    <div class="skill-section">
+        <div class="Frontend-box box">
+            <h3>Frontend</h3>
+            <p>HTML</p>
+            <div class="poll ">
+                <div class="poll-color " width="180px"></div>
+            </div>
+            <p>CSS</p>
+            <div class="poll ">
+                <div class="poll-color " style="width: 200px;"></div>
+            </div>
+            <p>JAVA SCRIPT</p>
+            <div class="poll ">
+                <div class="poll-color " style="width: 100px;"></div>
+            </div>
+        </div>
+        <div class="tools box ">
+            <h3>Tools</h3>
+            <p>VS Code</p>
+            <div class="poll ">
+                <div class="poll-color " style="width: 220px;"></div>
+            </div>
+            <p>GIT</p>
+            <div class="poll ">
+                <div class="poll-color " style="width: 160px;"></div>
+            </div>
+            <p>GIT-HUB</p>
+            <div class="poll ">
+                <div class="poll-color " style="width: 160px;"></div>
+            </div>
+        </div>
+    </div>
+    <div class="project-section">
+        <div class="about">
+            <h2>My Projects</h2>
+        </div>
+        <div class="frames">
+            <div class="frame1">
+                <div class="frame-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <h5 style="padding: 10px;">E-Commerce Website</h5>
+                <p style="padding: 10px; padding-top: 0px; font-size: 13px;">A Fully resposive e-commerce site with product filtering and cart functionally</p>
+            </div>
+            <div class="frame1">
+                <div class="frame-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                <h5 style="padding: 10px;">Weather App</h5>
+                <p style="padding: 10px; padding-top: 0px; font-size: 13px;">A Fully resposive e-commerce site with product filtering and cart functionally</p>
+            </div>
+            <div class="frame1">
+                <div class="frame-icon"><i class="fa-solid fa-list-check"></i> </div>
+                <h5 style="padding: 10px;">Task Manager</h5>
+                <p style="padding: 10px; padding-top: 0px; font-size: 13px;">A Fully resposive e-commerce site with product filtering and cart functionally</p>
+            </div>
+
+        </div>
+    </div>
+    <div class="contact">
+        <div class="about">
+            <h2>Get in Touch</h2>
+        </div>
+        <div class="all-contact">
+            <div class="info">
+                <p class="para1">Let's Connect</p>
+                <p class="para2">I'm currently available for freelancework or full-time positions feel free to reach <br>out if you have a project in mind or just want to connect</p>
+                <p><i class="fa-solid fa-envelope"></i>mprajapati63944@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>+91 9817148965</p>
+                <p><i class="fa-solid fa-location-dot"></i>Ahmedabad, Gujarat</p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-github"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+            <div class="form">
+                <form>
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your E-mail">
+                    <input type="text" placeholder="Subject">
+                    <textarea rows="1" cols="1" placeholder="Message"></textarea>
+                    <button type="submit" class="submit">Send Message</button></form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
